@@ -1,0 +1,10 @@
+test_id,requirement,test_case,actual_result,status
+T01,Provider selector,Mock provider returns normalized result,Passed,Pass
+T02,Provider selector,Unknown provider is rejected,Passed,Pass
+T03,Credential validation,OpenAI missing credentials fail locally,Passed,Pass
+T04,Credential validation,Gemini missing credentials fail locally,Passed,Pass
+T05,CLI chat,Empty input is handled and exit is clean,Passed,Pass
+T06,CLI chat,Unknown provider produces readable error,Passed,Pass
+T07,Conversation management,Two conversation histories remain independent,Passed,Pass
+T08,Streaming,Three async chunks are combined,Passed,Pass
+T09,Streaming,Interrupted async stream raises a clear exception,Passed,Pass
